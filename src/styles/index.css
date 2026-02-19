@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap&subset=latin");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    /* 🌞 Light mode variables */
+    :root {
+        --bg: theme(colors.neutral.100);
+        --text-primary: theme(colors.neutral.800);
+        --text-secondary: theme(colors.neutral.500);
+        --text-muted: theme(colors.neutral.400);
+        --primary: theme(colors.emerald.400);
+        --accent: theme(colors.rose.500);
+        --shadow1:
+            0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
+            0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+    }
+
+    /* 🌙 Dark mode variables */
+    .dark {
+        --bg: theme(colors.neutral.900);
+        --text-primary: theme(colors.neutral.100);
+        --text-secondary: theme(colors.neutral.400);
+        --text-muted: theme(colors.neutral.500);
+        --primary: theme(colors.emerald.400);
+        --accent: theme(colors.rose.500);
+        --shadow1:
+            0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
+            0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+    }
+
+    /* 🧩 Base body styles */
+    body {
+        @apply bg-[var(--bg)] font-inter text-[var(--text-primary)] antialiased transition-colors duration-300;
+    }
+}
